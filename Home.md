@@ -1,0 +1,1 @@
+It is local server for creating MVP projects, especially for NaviHackathon.
